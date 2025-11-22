@@ -1,0 +1,153 @@
+query SQLQuery = MCD!Schema.allInstances()->
+    collect(s | s.generateCompleteSQL().writeTo('C:/workspace_idm/DCDtoMCD/models/output/output_schema.sql'));
+
+
+helper def: DB_NAME : String = 
+    MCD!Schema.allInstances()->first().nom;
+
+helper def: DB_USER : String = 
+    MCD!Schema.allInstances()->first().nom;
+
+helper def: DB_PASSWORD : String = 'pAssw@rd';
+
+helper context MCD!Schema def: generateHeader() : String =
+    '-- Database: ' + self.nom + '\n' +
+    '-- User: ' + self.nom + '\n' +
+    '-- Password: pAssw@rd' + '\n\n' +
+    'DROP DATABASE IF EXISTS ' + self.nom + ';' + '\n' +
+    'DROP USER IF EXISTS ' + self.nom + ';' + '\n' +
+    'CREATE USER ' + self.nom + ' WITH PASSWORD \'pAssw@rd\';' + '\n' +
+    'CREATE DATABASE ' + self.nom + '\n' +
+    '    OWNER = ' + self.nom + '\n' +
+    '    ENCODING = \'UTF8\'' + '\n' +
+    '    LC_COLLATE = \'en_US.UTF-8\'' + '\n' +
+    '    LC_CTYPE = \'en_US.UTF-8\';' + '\n' +
+    '\\c ' + self.nom + '\n' +
+    'GRANT ALL PRIVILEGES ON DATABASE ' + self.nom + ' TO ' + self.nom + ';' + '\n';
+
+helper context MCD!Schema def: generateDropStatements() : String =
+    '\n-- Drop existing tables' + '\n' +
+    self.tables->iterate(t; acc : String = '' |
+        acc + 'DROP TABLE IF EXISTS ' + t.nom + ' CASCADE;' + '\n'
+    );
+
+helper context MCD!Colonne def: getPostgreSQLType() : String =
+    if self.type = 'String' or self.type = 'VARCHAR' then 'VARCHAR(255)'
+    else if self.type = 'Integer' or self.type = 'Int' then 'INTEGER'
+    else if self.type = 'Long' or self.type = 'BigInt' then 'BIGINT'
+    else if self.type = 'Boolean' or self.type = 'Bool' then 'BOOLEAN'
+    else if self.type = 'Date' then 'DATE'
+    else if self.type = 'DateTime' or self.type = 'Timestamp' then 'TIMESTAMP'
+    else if self.type = 'Time' then 'TIME'
+    else if self.type = 'Float' or self.type = 'Double' then 'NUMERIC(10,2)'
+    else if self.type = 'Decimal' then 'NUMERIC(15,2)'
+    else if self.type = 'Text' then 'TEXT'
+    else if self.type = 'Blob' or self.type = 'Binary' then 'BYTEA'
+    else 'VARCHAR(255)'
+    endif endif endif endif endif endif endif endif endif endif endif;
+
+
+
+helper context MCD!Colonne def: getNotNullConstraint() : String =
+    if self.oclIsTypeOf(MCD!PK) then ' NOT NULL'
+    else ''
+    endif;
+
+helper context MCD!Colonne def: generateColumnDefinition() : String =
+    '    ' + self.nom + ' ' + self.getPostgreSQLType() + self.getNotNullConstraint();
+
+
+
+helper context MCD!Table def: generatePrimaryKeyConstraint() : String =
+    let pks : Sequence(MCD!PK) = self.colonnes->select(c | c.oclIsTypeOf(MCD!PK)) in
+    if pks->size() > 0 then
+        ',\n    CONSTRAINT PK_' + self.nom + ' PRIMARY KEY (' +
+        pks->iterate(pk; acc : String = '' |
+            if acc = '' then pk.nom
+            else acc + ', ' + pk.nom
+            endif
+        ) + ')'
+    else
+        ''
+    endif;
+
+
+
+helper context MCD!Table def: generateCreateTable() : String =
+    '\nCREATE TABLE ' + self.nom + ' (' + '\n' +
+    self.colonnes->iterate(c; acc : String = '' |
+        if acc = '' then
+            c.generateColumnDefinition()
+        else
+            acc + ',' + '\n' + c.generateColumnDefinition()
+        endif
+    ) +
+    self.generatePrimaryKeyConstraint() +
+    '\n);';
+
+helper context MCD!Schema def: generateTables() : String =
+    '\n-- Create tables' + '\n' +
+    self.tables->iterate(t; acc : String = '' |
+        acc + t.generateCreateTable() + '\n'
+    );
+
+
+
+helper context MCD!Table def: getPrimaryKeyName() : String =
+    let pk : MCD!PK = self.colonnes->select(c | c.oclIsTypeOf(MCD!PK))->first() in
+    if pk.oclIsUndefined() then 'id'
+    else pk.nom
+    endif;
+
+helper context MCD!Table def: generateForeignKeys() : String =
+    let fks : Sequence(MCD!FK) = self.colonnes->select(c | c.oclIsTypeOf(MCD!FK)) in
+    fks->iterate(fk; acc : String = '' |
+        acc + 
+        'ALTER TABLE ' + self.nom + '\n' +
+        '    ADD CONSTRAINT FK_' + self.nom + '_' + fk.nom + '\n' +
+        '    FOREIGN KEY (' + fk.nom + ')' + '\n' +
+        '    REFERENCES ' + fk.reference.nom + '(' + fk.reference.getPrimaryKeyName() + ')' + '\n' +
+        '    ON DELETE CASCADE;' + '\n\n'
+    );
+
+helper context MCD!Schema def: generateConstraints() : String =
+    '\n-- Foreign keys' + '\n' +
+    self.tables->iterate(t; acc : String = '' |
+        acc + t.generateForeignKeys()
+    );
+
+
+helper context MCD!Table def: generateIndexes() : String =
+    let fks : Sequence(MCD!FK) = self.colonnes->select(c | c.oclIsTypeOf(MCD!FK)) in
+    fks->iterate(fk; acc : String = '' |
+        acc + 
+        'CREATE INDEX IDX_' + self.nom + '_' + fk.nom + 
+        ' ON ' + self.nom + '(' + fk.nom + ');' + '\n'
+    );
+
+helper context MCD!Schema def: generateIndexes() : String =
+    '\n-- Indexes' + '\n' +
+    self.tables->iterate(t; acc : String = '' |
+        acc + t.generateIndexes()
+    );
+
+
+
+helper context MCD!Schema def: generateFooter() : String =
+    '\nCOMMIT;' + '\n\n' +
+    'SELECT table_name' + '\n' +
+    'FROM information_schema.tables' + '\n' +
+    'WHERE table_schema = \'public\'' + '\n' +
+    'ORDER BY table_name;' + '\n';
+
+
+
+helper context MCD!Schema def: generateCompleteSQL() : String =
+    '-- Generated by ATL Query' + '\n' +
+    '-- Schema: ' + self.nom + '\n\n' +
+    self.generateHeader() +
+    self.generateDropStatements() +
+    self.generateTables() +
+    self.generateConstraints() +
+    self.generateIndexes() +
+    self.generateFooter();

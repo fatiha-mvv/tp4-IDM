@@ -1,0 +1,329 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:description="http://www.eclipse.org/sirius/description/1.1.0" xmlns:description_1="http://www.eclipse.org/sirius/diagram/description/1.1.0" xmlns:diagram="http://www.eclipse.org/sirius/diagram/1.1.0" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:notation="http://www.eclipse.org/gmf/runtime/1.0.3/notation" xmlns:style="http://www.eclipse.org/sirius/diagram/description/style/1.1.0" xmlns:viewpoint="http://www.eclipse.org/sirius/1.1.0" xsi:schemaLocation="http://www.eclipse.org/sirius/description/1.1.0 http://www.eclipse.org/sirius/1.1.0#//description http://www.eclipse.org/sirius/diagram/description/1.1.0 http://www.eclipse.org/sirius/diagram/1.1.0#//description http://www.eclipse.org/sirius/diagram/description/style/1.1.0 http://www.eclipse.org/sirius/diagram/1.1.0#//description/style">
+  <viewpoint:DAnalysis uid="_kmRFQMQJEfCzd4-T9uKsDQ" selectedViews="_kpbG8MQJEfCzd4-T9uKsDQ _kpsMsMQJEfCzd4-T9uKsDQ _kpuB4MQJEfCzd4-T9uKsDQ _kp0IgMQJEfCzd4-T9uKsDQ" version="15.4.1.202403191723">
+    <semanticResources>MCD.ecore</semanticResources>
+    <ownedViews xmi:type="viewpoint:DView" uid="_kpbG8MQJEfCzd4-T9uKsDQ">
+      <viewpoint xmi:type="description:Viewpoint" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']"/>
+      <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="_lEVhUMQJEfCzd4-T9uKsDQ" name="MCD class diagram" repPath="#_lEItAMQJEfCzd4-T9uKsDQ" changeId="1763420653488">
+        <description xmi:type="description_1:DiagramDescription" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']"/>
+        <target xmi:type="ecore:EPackage" href="MCD.ecore#/"/>
+      </ownedRepresentationDescriptors>
+    </ownedViews>
+    <ownedViews xmi:type="viewpoint:DView" uid="_kpsMsMQJEfCzd4-T9uKsDQ">
+      <viewpoint xmi:type="description:Viewpoint" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Review']"/>
+    </ownedViews>
+    <ownedViews xmi:type="viewpoint:DView" uid="_kpuB4MQJEfCzd4-T9uKsDQ">
+      <viewpoint xmi:type="description:Viewpoint" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Archetype']"/>
+    </ownedViews>
+    <ownedViews xmi:type="viewpoint:DView" uid="_kp0IgMQJEfCzd4-T9uKsDQ">
+      <viewpoint xmi:type="description:Viewpoint" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Generation']"/>
+    </ownedViews>
+  </viewpoint:DAnalysis>
+  <diagram:DSemanticDiagram uid="_lEItAMQJEfCzd4-T9uKsDQ">
+    <ownedAnnotationEntries xmi:type="description:AnnotationEntry" uid="_lEXWgMQJEfCzd4-T9uKsDQ" source="GMF_DIAGRAMS">
+      <data xmi:type="notation:Diagram" xmi:id="_lEXWgcQJEfCzd4-T9uKsDQ" type="Sirius" element="_lEItAMQJEfCzd4-T9uKsDQ" measurementUnit="Pixel">
+        <children xmi:type="notation:Node" xmi:id="_ler7AMQJEfCzd4-T9uKsDQ" type="2003" element="_lePPEMQJEfCzd4-T9uKsDQ">
+          <children xmi:type="notation:Node" xmi:id="_lesiEMQJEfCzd4-T9uKsDQ" type="5007"/>
+          <children xmi:type="notation:Node" xmi:id="_lesiEcQJEfCzd4-T9uKsDQ" type="7004">
+            <children xmi:type="notation:Node" xmi:id="_levlY8QJEfCzd4-T9uKsDQ" type="3010" element="_ledRg8QJEfCzd4-T9uKsDQ">
+              <styles xmi:type="notation:FontStyle" xmi:id="_levlZMQJEfCzd4-T9uKsDQ" fontName="Segoe UI" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_levlZcQJEfCzd4-T9uKsDQ"/>
+            </children>
+            <styles xmi:type="notation:SortingStyle" xmi:id="_lesiEsQJEfCzd4-T9uKsDQ"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_lesiE8QJEfCzd4-T9uKsDQ"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_ler7AcQJEfCzd4-T9uKsDQ" fontName="Segoe UI" fontHeight="8"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ler7AsQJEfCzd4-T9uKsDQ" x="190" y="280"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_letJIMQJEfCzd4-T9uKsDQ" type="2003" element="_leRrUcQJEfCzd4-T9uKsDQ">
+          <children xmi:type="notation:Node" xmi:id="_letJI8QJEfCzd4-T9uKsDQ" type="5007"/>
+          <children xmi:type="notation:Node" xmi:id="_letJJMQJEfCzd4-T9uKsDQ" type="7004">
+            <children xmi:type="notation:Node" xmi:id="_lewMcMQJEfCzd4-T9uKsDQ" type="3010" element="_leefoMQJEfCzd4-T9uKsDQ">
+              <styles xmi:type="notation:FontStyle" xmi:id="_lewMccQJEfCzd4-T9uKsDQ" fontName="Segoe UI" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_lewMcsQJEfCzd4-T9uKsDQ"/>
+            </children>
+            <styles xmi:type="notation:SortingStyle" xmi:id="_letJJcQJEfCzd4-T9uKsDQ"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_letJJsQJEfCzd4-T9uKsDQ"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_letJIcQJEfCzd4-T9uKsDQ" fontName="Segoe UI" fontHeight="8"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_letJIsQJEfCzd4-T9uKsDQ" x="370" y="130"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_letwMMQJEfCzd4-T9uKsDQ" type="2003" element="_leS5ccQJEfCzd4-T9uKsDQ">
+          <children xmi:type="notation:Node" xmi:id="_letwM8QJEfCzd4-T9uKsDQ" type="5007"/>
+          <children xmi:type="notation:Node" xmi:id="_letwNMQJEfCzd4-T9uKsDQ" type="7004">
+            <children xmi:type="notation:Node" xmi:id="_lewMc8QJEfCzd4-T9uKsDQ" type="3010" element="_leftwMQJEfCzd4-T9uKsDQ">
+              <styles xmi:type="notation:FontStyle" xmi:id="_lewMdMQJEfCzd4-T9uKsDQ" fontName="Segoe UI" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_lewMdcQJEfCzd4-T9uKsDQ"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_lewzgMQJEfCzd4-T9uKsDQ" type="3010" element="_leg74cQJEfCzd4-T9uKsDQ">
+              <styles xmi:type="notation:FontStyle" xmi:id="_lewzgcQJEfCzd4-T9uKsDQ" fontName="Segoe UI" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_lewzgsQJEfCzd4-T9uKsDQ"/>
+            </children>
+            <styles xmi:type="notation:SortingStyle" xmi:id="_letwNcQJEfCzd4-T9uKsDQ"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_letwNsQJEfCzd4-T9uKsDQ"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_letwMcQJEfCzd4-T9uKsDQ" fontName="Segoe UI" fontHeight="8"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_letwMsQJEfCzd4-T9uKsDQ" x="705" y="60" height="104"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_leuXQMQJEfCzd4-T9uKsDQ" type="2003" element="_leUHkcQJEfCzd4-T9uKsDQ">
+          <children xmi:type="notation:Node" xmi:id="_leuXQ8QJEfCzd4-T9uKsDQ" type="5007"/>
+          <children xmi:type="notation:Node" xmi:id="_leuXRMQJEfCzd4-T9uKsDQ" type="7004">
+            <styles xmi:type="notation:SortingStyle" xmi:id="_leuXRcQJEfCzd4-T9uKsDQ"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_leuXRsQJEfCzd4-T9uKsDQ"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_leuXQcQJEfCzd4-T9uKsDQ" fontName="Segoe UI" fontHeight="8"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_leuXQsQJEfCzd4-T9uKsDQ" x="605" y="250"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_leuXR8QJEfCzd4-T9uKsDQ" type="2003" element="_leV8wMQJEfCzd4-T9uKsDQ">
+          <children xmi:type="notation:Node" xmi:id="_leu-UsQJEfCzd4-T9uKsDQ" type="5007"/>
+          <children xmi:type="notation:Node" xmi:id="_levlYMQJEfCzd4-T9uKsDQ" type="7004">
+            <styles xmi:type="notation:SortingStyle" xmi:id="_levlYcQJEfCzd4-T9uKsDQ"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_levlYsQJEfCzd4-T9uKsDQ"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_leu-UMQJEfCzd4-T9uKsDQ" fontName="Segoe UI" fontHeight="8"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_leu-UcQJEfCzd4-T9uKsDQ" x="875" y="347"/>
+        </children>
+        <styles xmi:type="notation:DiagramStyle" xmi:id="_lEXWgsQJEfCzd4-T9uKsDQ"/>
+        <edges xmi:type="notation:Edge" xmi:id="_lexakMQJEfCzd4-T9uKsDQ" type="4001" element="_lej_MMQJEfCzd4-T9uKsDQ" source="_ler7AMQJEfCzd4-T9uKsDQ" target="_letJIMQJEfCzd4-T9uKsDQ">
+          <children xmi:type="notation:Node" xmi:id="_lexalMQJEfCzd4-T9uKsDQ" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_lexalcQJEfCzd4-T9uKsDQ" x="30" y="-38"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_lexalsQJEfCzd4-T9uKsDQ" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_lexal8QJEfCzd4-T9uKsDQ" x="62" y="10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_lexamMQJEfCzd4-T9uKsDQ" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_lexamcQJEfCzd4-T9uKsDQ" x="-6" y="9"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_lexakcQJEfCzd4-T9uKsDQ" routing="Rectilinear"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_lexaksQJEfCzd4-T9uKsDQ" fontColor="7490599" fontName="Segoe UI" fontHeight="8"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_lexak8QJEfCzd4-T9uKsDQ" points="[59, 20, -121, 170]$[165, 20, -15, 170]$[165, -101, -15, 49]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_leyBoMQJEfCzd4-T9uKsDQ" id="(0.5,0.5)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_leyBocQJEfCzd4-T9uKsDQ" id="(0.5,0.5)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_leyBosQJEfCzd4-T9uKsDQ" type="4001" element="_lelNU8QJEfCzd4-T9uKsDQ" source="_letJIMQJEfCzd4-T9uKsDQ" target="_letwMMQJEfCzd4-T9uKsDQ">
+          <children xmi:type="notation:Node" xmi:id="_leyBpsQJEfCzd4-T9uKsDQ" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_leyBp8QJEfCzd4-T9uKsDQ" x="-15" y="-10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_leyBqMQJEfCzd4-T9uKsDQ" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_leyBqcQJEfCzd4-T9uKsDQ" x="33" y="10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_leyosMQJEfCzd4-T9uKsDQ" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_leyoscQJEfCzd4-T9uKsDQ" x="-26" y="10"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_leyBo8QJEfCzd4-T9uKsDQ" routing="Rectilinear"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_leyBpMQJEfCzd4-T9uKsDQ" fontColor="7490599" fontName="Segoe UI" fontHeight="8"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_leyBpcQJEfCzd4-T9uKsDQ" points="[59, -18, -276, 48]$[276, -18, -59, 48]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_leyossQJEfCzd4-T9uKsDQ" id="(0.5,0.5)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_leyos8QJEfCzd4-T9uKsDQ" id="(0.5,0.5196078431372549)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_leyotMQJEfCzd4-T9uKsDQ" type="4001" element="_lembc8QJEfCzd4-T9uKsDQ" source="_leuXR8QJEfCzd4-T9uKsDQ" target="_letJIMQJEfCzd4-T9uKsDQ">
+          <children xmi:type="notation:Node" xmi:id="_leyouMQJEfCzd4-T9uKsDQ" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_leyoucQJEfCzd4-T9uKsDQ" x="-76" y="10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_lezPwMQJEfCzd4-T9uKsDQ" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_lezPwcQJEfCzd4-T9uKsDQ" x="-82" y="10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_lezPwsQJEfCzd4-T9uKsDQ" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_lezPw8QJEfCzd4-T9uKsDQ" x="-49" y="269"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_leyotcQJEfCzd4-T9uKsDQ" routing="Rectilinear"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_leyotsQJEfCzd4-T9uKsDQ" fontColor="7490599" fontName="Segoe UI" fontHeight="8"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_leyot8QJEfCzd4-T9uKsDQ" points="[-59, -20, 446, 197]$[-498, -20, 7, 197]$[-498, -168, 7, 49]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_lezPxMQJEfCzd4-T9uKsDQ" id="(0.5,0.5)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_lezPxcQJEfCzd4-T9uKsDQ" id="(0.5,0.5)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_lezPxsQJEfCzd4-T9uKsDQ" type="4001" element="_leoQoMQJEfCzd4-T9uKsDQ" source="_leuXQMQJEfCzd4-T9uKsDQ" target="_letwMMQJEfCzd4-T9uKsDQ">
+          <children xmi:type="notation:Node" xmi:id="_lez20MQJEfCzd4-T9uKsDQ" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_lez20cQJEfCzd4-T9uKsDQ" y="-10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_lez20sQJEfCzd4-T9uKsDQ" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_lez208QJEfCzd4-T9uKsDQ" y="10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_lez21MQJEfCzd4-T9uKsDQ" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_lez21cQJEfCzd4-T9uKsDQ" y="10"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_lezPx8QJEfCzd4-T9uKsDQ" routing="Tree"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_lezPyMQJEfCzd4-T9uKsDQ" fontName="Segoe UI" fontHeight="8"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_lezPycQJEfCzd4-T9uKsDQ" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_le0d4MQJEfCzd4-T9uKsDQ" id="(0.5,0.5)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_le0d4cQJEfCzd4-T9uKsDQ" id="(0.5,0.5196078431372549)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_le0d4sQJEfCzd4-T9uKsDQ" type="4001" element="_leqF0MQJEfCzd4-T9uKsDQ" source="_leuXR8QJEfCzd4-T9uKsDQ" target="_letwMMQJEfCzd4-T9uKsDQ">
+          <children xmi:type="notation:Node" xmi:id="_le0d5sQJEfCzd4-T9uKsDQ" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_le0d58QJEfCzd4-T9uKsDQ" y="-10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_le0d6MQJEfCzd4-T9uKsDQ" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_le1E8MQJEfCzd4-T9uKsDQ" y="10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_le1E8cQJEfCzd4-T9uKsDQ" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_le1E8sQJEfCzd4-T9uKsDQ" y="10"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_le0d48QJEfCzd4-T9uKsDQ" routing="Tree"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_le0d5MQJEfCzd4-T9uKsDQ" fontName="Segoe UI" fontHeight="8"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_le0d5cQJEfCzd4-T9uKsDQ" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_le1E88QJEfCzd4-T9uKsDQ" id="(0.5,0.5)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_le1E9MQJEfCzd4-T9uKsDQ" id="(0.5,0.5196078431372549)"/>
+        </edges>
+      </data>
+    </ownedAnnotationEntries>
+    <ownedAnnotationEntries xmi:type="description:AnnotationEntry" uid="_lEggcMQJEfCzd4-T9uKsDQ" source="DANNOTATION_CUSTOMIZATION_KEY">
+      <data xmi:type="diagram:ComputedStyleDescriptionRegistry" uid="_lEggccQJEfCzd4-T9uKsDQ">
+        <computedStyleDescriptions xmi:type="style:EdgeStyleDescription" xmi:id="_lekmQMQJEfCzd4-T9uKsDQ" sourceArrow="FillDiamond" routingStyle="manhattan">
+          <strokeColor xmi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='black']"/>
+          <centerLabelStyleDescription xmi:type="style:CenterLabelStyleDescription" xmi:id="_lekmQcQJEfCzd4-T9uKsDQ" showIcon="false" labelExpression="service:render">
+            <labelColor xmi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='black']"/>
+          </centerLabelStyleDescription>
+          <endLabelStyleDescription xmi:type="style:EndLabelStyleDescription" xmi:id="_lekmQsQJEfCzd4-T9uKsDQ" labelSize="6" showIcon="false" labelExpression="service:eKeysLabel">
+            <labelColor xmi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='dark_blue']"/>
+          </endLabelStyleDescription>
+        </computedStyleDescriptions>
+        <computedStyleDescriptions xmi:type="style:EdgeStyleDescription" xmi:id="_lenCgMQJEfCzd4-T9uKsDQ" routingStyle="manhattan">
+          <strokeColor xmi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='black']"/>
+          <centerLabelStyleDescription xmi:type="style:CenterLabelStyleDescription" xmi:id="_lenCgcQJEfCzd4-T9uKsDQ" showIcon="false" labelExpression="service:render">
+            <labelFormat>bold</labelFormat>
+            <labelColor xmi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='black']"/>
+          </centerLabelStyleDescription>
+          <endLabelStyleDescription xmi:type="style:EndLabelStyleDescription" xmi:id="_lenCgsQJEfCzd4-T9uKsDQ" labelSize="6" showIcon="false" labelExpression="service:eKeysLabel">
+            <labelColor xmi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='dark_blue']"/>
+          </endLabelStyleDescription>
+        </computedStyleDescriptions>
+      </data>
+    </ownedAnnotationEntries>
+    <ownedDiagramElements xmi:type="diagram:DNodeList" uid="_lePPEMQJEfCzd4-T9uKsDQ" name="Schema" tooltipText="" outgoingEdges="_lej_MMQJEfCzd4-T9uKsDQ" width="12" height="10">
+      <target xmi:type="ecore:EClass" href="MCD.ecore#//Schema"/>
+      <semanticElements xmi:type="ecore:EClass" href="MCD.ecore#//Schema"/>
+      <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_leP2IMQJEfCzd4-T9uKsDQ" borderSize="1" borderSizeComputationExpression="1" backgroundStyle="Liquid" foregroundColor="255,252,216">
+        <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']/@defaultLayer/@containerMappings[name='EC%20EClass']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']/@defaultLayer/@containerMappings[name='EC%20EClass']"/>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_ledRg8QJEfCzd4-T9uKsDQ" name="nom : EString" tooltipText="">
+        <target xmi:type="ecore:EAttribute" href="MCD.ecore#//Schema/nom"/>
+        <semanticElements xmi:type="ecore:EAttribute" href="MCD.ecore#//Schema/nom"/>
+        <ownedStyle xmi:type="diagram:BundledImage" uid="_led4kMQJEfCzd4-T9uKsDQ" labelAlignment="LEFT">
+          <description xmi:type="style:BundledImageDescription" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']/@defaultLayer/@containerMappings[name='EC%20EClass']/@subNodeMappings[name='EC%20EAttribute']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']/@defaultLayer/@containerMappings[name='EC%20EClass']/@subNodeMappings[name='EC%20EAttribute']"/>
+      </ownedElements>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNodeList" uid="_leRrUcQJEfCzd4-T9uKsDQ" name="Table" tooltipText="" outgoingEdges="_lelNU8QJEfCzd4-T9uKsDQ" incomingEdges="_lej_MMQJEfCzd4-T9uKsDQ _lembc8QJEfCzd4-T9uKsDQ" width="12" height="10">
+      <target xmi:type="ecore:EClass" href="MCD.ecore#//Table"/>
+      <semanticElements xmi:type="ecore:EClass" href="MCD.ecore#//Table"/>
+      <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_leSSYMQJEfCzd4-T9uKsDQ" borderSize="1" borderSizeComputationExpression="1" backgroundStyle="Liquid" foregroundColor="255,252,216">
+        <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']/@defaultLayer/@containerMappings[name='EC%20EClass']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']/@defaultLayer/@containerMappings[name='EC%20EClass']"/>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_leefoMQJEfCzd4-T9uKsDQ" name="nom : EString" tooltipText="">
+        <target xmi:type="ecore:EAttribute" href="MCD.ecore#//Table/nom"/>
+        <semanticElements xmi:type="ecore:EAttribute" href="MCD.ecore#//Table/nom"/>
+        <ownedStyle xmi:type="diagram:BundledImage" uid="_lefGsMQJEfCzd4-T9uKsDQ" labelAlignment="LEFT">
+          <description xmi:type="style:BundledImageDescription" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']/@defaultLayer/@containerMappings[name='EC%20EClass']/@subNodeMappings[name='EC%20EAttribute']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']/@defaultLayer/@containerMappings[name='EC%20EClass']/@subNodeMappings[name='EC%20EAttribute']"/>
+      </ownedElements>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNodeList" uid="_leS5ccQJEfCzd4-T9uKsDQ" name="Colonne" tooltipText="" incomingEdges="_lelNU8QJEfCzd4-T9uKsDQ _leoQoMQJEfCzd4-T9uKsDQ _leqF0MQJEfCzd4-T9uKsDQ" width="12" height="10">
+      <target xmi:type="ecore:EClass" href="MCD.ecore#//Colonne"/>
+      <semanticElements xmi:type="ecore:EClass" href="MCD.ecore#//Colonne"/>
+      <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_leTggMQJEfCzd4-T9uKsDQ" borderSize="1" borderSizeComputationExpression="1" backgroundStyle="Liquid" foregroundColor="255,252,216">
+        <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']/@defaultLayer/@containerMappings[name='EC%20EClass']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']/@defaultLayer/@containerMappings[name='EC%20EClass']"/>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_leftwMQJEfCzd4-T9uKsDQ" name="nom : EString" tooltipText="">
+        <target xmi:type="ecore:EAttribute" href="MCD.ecore#//Colonne/nom"/>
+        <semanticElements xmi:type="ecore:EAttribute" href="MCD.ecore#//Colonne/nom"/>
+        <ownedStyle xmi:type="diagram:BundledImage" uid="_leg74MQJEfCzd4-T9uKsDQ" labelAlignment="LEFT">
+          <description xmi:type="style:BundledImageDescription" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']/@defaultLayer/@containerMappings[name='EC%20EClass']/@subNodeMappings[name='EC%20EAttribute']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']/@defaultLayer/@containerMappings[name='EC%20EClass']/@subNodeMappings[name='EC%20EAttribute']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_leg74cQJEfCzd4-T9uKsDQ" name="type : EString" tooltipText="">
+        <target xmi:type="ecore:EAttribute" href="MCD.ecore#//Colonne/type"/>
+        <semanticElements xmi:type="ecore:EAttribute" href="MCD.ecore#//Colonne/type"/>
+        <ownedStyle xmi:type="diagram:BundledImage" uid="_lehi8MQJEfCzd4-T9uKsDQ" labelAlignment="LEFT">
+          <description xmi:type="style:BundledImageDescription" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']/@defaultLayer/@containerMappings[name='EC%20EClass']/@subNodeMappings[name='EC%20EAttribute']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']/@defaultLayer/@containerMappings[name='EC%20EClass']/@subNodeMappings[name='EC%20EAttribute']"/>
+      </ownedElements>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNodeList" uid="_leUHkcQJEfCzd4-T9uKsDQ" name="PK" tooltipText="" outgoingEdges="_leoQoMQJEfCzd4-T9uKsDQ" width="12" height="10">
+      <target xmi:type="ecore:EClass" href="MCD.ecore#//PK"/>
+      <semanticElements xmi:type="ecore:EClass" href="MCD.ecore#//PK"/>
+      <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_leUuoMQJEfCzd4-T9uKsDQ" borderSize="1" borderSizeComputationExpression="1" backgroundStyle="Liquid" foregroundColor="255,252,216">
+        <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']/@defaultLayer/@containerMappings[name='EC%20EClass']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']/@defaultLayer/@containerMappings[name='EC%20EClass']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNodeList" uid="_leV8wMQJEfCzd4-T9uKsDQ" name="FK" tooltipText="" outgoingEdges="_lembc8QJEfCzd4-T9uKsDQ _leqF0MQJEfCzd4-T9uKsDQ" width="12" height="10">
+      <target xmi:type="ecore:EClass" href="MCD.ecore#//FK"/>
+      <semanticElements xmi:type="ecore:EClass" href="MCD.ecore#//FK"/>
+      <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_leV8wcQJEfCzd4-T9uKsDQ" borderSize="1" borderSizeComputationExpression="1" backgroundStyle="Liquid" foregroundColor="255,252,216">
+        <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']/@defaultLayer/@containerMappings[name='EC%20EClass']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']/@defaultLayer/@containerMappings[name='EC%20EClass']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_lej_MMQJEfCzd4-T9uKsDQ" name="[0..*] tables" sourceNode="_lePPEMQJEfCzd4-T9uKsDQ" targetNode="_leRrUcQJEfCzd4-T9uKsDQ">
+      <target xmi:type="ecore:EReference" href="MCD.ecore#//Schema/tables"/>
+      <semanticElements xmi:type="ecore:EReference" href="MCD.ecore#//Schema/tables"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_lekmQ8QJEfCzd4-T9uKsDQ" description="_lekmQMQJEfCzd4-T9uKsDQ" sourceArrow="FillDiamond" routingStyle="manhattan" strokeColor="0,0,0">
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_lekmRcQJEfCzd4-T9uKsDQ" showIcon="false"/>
+        <endLabelStyle xmi:type="diagram:EndLabelStyle" uid="_lekmRMQJEfCzd4-T9uKsDQ" showIcon="false" labelColor="39,76,114">
+          <customFeatures>labelSize</customFeatures>
+        </endLabelStyle>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']/@defaultLayer/@edgeMappings[name='EC_EReference']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_lelNU8QJEfCzd4-T9uKsDQ" name="[0..*] colonnes" sourceNode="_leRrUcQJEfCzd4-T9uKsDQ" targetNode="_leS5ccQJEfCzd4-T9uKsDQ">
+      <target xmi:type="ecore:EReference" href="MCD.ecore#//Table/colonnes"/>
+      <semanticElements xmi:type="ecore:EReference" href="MCD.ecore#//Table/colonnes"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_lel0YMQJEfCzd4-T9uKsDQ" description="_lekmQMQJEfCzd4-T9uKsDQ" sourceArrow="FillDiamond" routingStyle="manhattan" strokeColor="0,0,0">
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_lel0YsQJEfCzd4-T9uKsDQ" showIcon="false"/>
+        <endLabelStyle xmi:type="diagram:EndLabelStyle" uid="_lel0YcQJEfCzd4-T9uKsDQ" showIcon="false" labelColor="39,76,114">
+          <customFeatures>labelSize</customFeatures>
+        </endLabelStyle>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']/@defaultLayer/@edgeMappings[name='EC_EReference']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_lembc8QJEfCzd4-T9uKsDQ" name="[1..1] reference" sourceNode="_leV8wMQJEfCzd4-T9uKsDQ" targetNode="_leRrUcQJEfCzd4-T9uKsDQ">
+      <target xmi:type="ecore:EReference" href="MCD.ecore#//FK/reference"/>
+      <semanticElements xmi:type="ecore:EReference" href="MCD.ecore#//FK/reference"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_lenCg8QJEfCzd4-T9uKsDQ" description="_lenCgMQJEfCzd4-T9uKsDQ" routingStyle="manhattan" strokeColor="0,0,0">
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_lenChcQJEfCzd4-T9uKsDQ" showIcon="false"/>
+        <endLabelStyle xmi:type="diagram:EndLabelStyle" uid="_lenChMQJEfCzd4-T9uKsDQ" showIcon="false" labelColor="39,76,114">
+          <customFeatures>labelSize</customFeatures>
+        </endLabelStyle>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']/@defaultLayer/@edgeMappings[name='EC_EReference']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_leoQoMQJEfCzd4-T9uKsDQ" sourceNode="_leUHkcQJEfCzd4-T9uKsDQ" targetNode="_leS5ccQJEfCzd4-T9uKsDQ">
+      <target xmi:type="ecore:EClass" href="MCD.ecore#//PK"/>
+      <semanticElements xmi:type="ecore:EClass" href="MCD.ecore#//PK"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_lepewMQJEfCzd4-T9uKsDQ" targetArrow="InputClosedArrow" routingStyle="tree">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']/@defaultLayer/@edgeMappings[name='EC%20ESupertypes']/@style"/>
+        <beginLabelStyle xmi:type="diagram:BeginLabelStyle" uid="_lepewcQJEfCzd4-T9uKsDQ" showIcon="false">
+          <labelFormat>italic</labelFormat>
+        </beginLabelStyle>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_lepewsQJEfCzd4-T9uKsDQ" showIcon="false"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']/@defaultLayer/@edgeMappings[name='EC%20ESupertypes']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_leqF0MQJEfCzd4-T9uKsDQ" sourceNode="_leV8wMQJEfCzd4-T9uKsDQ" targetNode="_leS5ccQJEfCzd4-T9uKsDQ">
+      <target xmi:type="ecore:EClass" href="MCD.ecore#//FK"/>
+      <semanticElements xmi:type="ecore:EClass" href="MCD.ecore#//FK"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_leqF0cQJEfCzd4-T9uKsDQ" targetArrow="InputClosedArrow" routingStyle="tree">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']/@defaultLayer/@edgeMappings[name='EC%20ESupertypes']/@style"/>
+        <beginLabelStyle xmi:type="diagram:BeginLabelStyle" uid="_leqF0sQJEfCzd4-T9uKsDQ" showIcon="false">
+          <labelFormat>italic</labelFormat>
+        </beginLabelStyle>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_leqF08QJEfCzd4-T9uKsDQ" showIcon="false"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']/@defaultLayer/@edgeMappings[name='EC%20ESupertypes']"/>
+    </ownedDiagramElements>
+    <description xmi:type="description_1:DiagramDescription" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']"/>
+    <filterVariableHistory xmi:type="diagram:FilterVariableHistory" uid="_lETFEMQJEfCzd4-T9uKsDQ"/>
+    <activatedLayers xmi:type="description_1:Layer" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']/@defaultLayer"/>
+    <activatedLayers xmi:type="description_1:AdditionalLayer" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']/@additionalLayers[name='Package']"/>
+    <activatedLayers xmi:type="description_1:AdditionalLayer" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']/@additionalLayers[name='Validation']"/>
+    <activatedLayers xmi:type="description_1:AdditionalLayer" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Archetype']/@ownedRepresentationExtensions[name='Entities%20With%20Archetypes']/@layers[name='Archetypes']"/>
+    <target xmi:type="ecore:EPackage" href="MCD.ecore#/"/>
+  </diagram:DSemanticDiagram>
+</xmi:XMI>
